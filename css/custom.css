@@ -1,0 +1,47 @@
+.portfolio-item-caption {
+    background-color: transparent !important;
+}
+.portfolio-item-caption-content {
+    display: none;
+}
+.portfolio-item img {
+    transition: transform 0.4s ease;
+}
+.portfolio-item:hover img {
+    transform: scale(1.08);
+}
+/* Force overlay container */
+.portfolio-item-caption {
+    background-color: rgba(0,0,0,0.7) !important;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Show overlay */
+.portfolio-item:hover .portfolio-item-caption {
+    opacity: 1;
+}
+
+/* Force content visible */
+.portfolio-item-caption-content {
+    display: flex !important;
+    gap: 12px;
+    z-index: 10;
+}
+
+/* Image animation */
+.portfolio-item img {
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.08);
+}
+.portfolio-item {
+    position: relative;
+}
